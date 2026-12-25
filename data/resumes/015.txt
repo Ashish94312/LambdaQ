@@ -1,0 +1,19 @@
+Curriculum Vitae
+
+Personal details
+Aditi Sharma
+12 Example Street, Jaipur
+aditi.sharma@example.com
+
+Where I have worked
+Copper Leaf Analytics, Data Engineer, Oct 2022 - Present
+Airflow pipelines loading data into Snowflake. Transformations in dbt.
+
+Copper Leaf Analytics, Associate Engineer, Jul 2021 - Sep 2022
+Python scripts and SQL tables.
+
+Where I studied
+B.Tech, 2017 - 2021
+
+What I use
+Python, SQL, Airflow, Snowflake, dbt

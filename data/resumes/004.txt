@@ -1,0 +1,21 @@
+Arjun Mehta
+arjun.mehta@example.com
+
+Objective
+Final-year student looking for a first role in web development.
+
+Education
+B.Tech Electronics, 2022 - 2026
+
+Personal Projects
+Library tracker, Jan 2025 - Apr 2025
+React front end with a Node.js API and MongoDB.
+
+Weather widget, Aug 2025 - Sep 2025
+Plain JavaScript, HTML and CSS.
+
+Skills
+JavaScript, React, Node.js, MongoDB, HTML, CSS
+
+Interests
+Cricket, chess, and I like to go trekking.

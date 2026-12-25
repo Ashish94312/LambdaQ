@@ -1,0 +1,15 @@
+S. Karthik
+karthik.s [at] example [dot] com
+Chennai
+
+EXPERIENCE
+
+Embedded Engineer, Volt & Vane, Jun 2018 - Till Date
+Firmware in C for motor controllers. FreeRTOS, CAN bus.
+Test scripts in Python.
+
+EDUCATION
+B.E. Electrical and Electronics, 2014 - 2018
+
+SKILLS
+C, Python, FreeRTOS, MATLAB

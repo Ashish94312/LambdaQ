@@ -1,0 +1,19 @@
+Vikram Singh Rathore
+vikram.rathore@example.com
+
+Work Experience
+
+Project Manager
+Dunes Infotech, Jan 2022 - Dec 2024
+Planned releases for a team of nine. Tracked work in Jira.
+
+Business Analyst
+Dunes Infotech, Apr 2019 - Dec 2021
+Wrote requirements and SQL queries for finance reports.
+
+Education
+MBA, Jun 2017 - Mar 2019
+B.Com, Jul 2014 - May 2017
+
+Skills
+Jira, Confluence, SQL, Excel, Scrum

@@ -1,0 +1,20 @@
+Neha Kulkarni
+QA Engineer
+neha.kulkarni@example.com
+
+Employment
+
+Orchid Payments, QA Engineer, Mar 2024 - Present
+Automated regression suites using Selenium and Python.
+
+Career break, Jul 2023 - Feb 2024
+Full-time family care.
+
+Teakwood Retail, Test Engineer, Jan 2021 - Jun 2023
+Manual and API testing using Postman and JMeter.
+
+Education
+B.Sc IT, 2017 - 2020
+
+Skills
+Selenium, Python, Postman, JMeter, Jira

@@ -1,0 +1,122 @@
+{
+  "001": {
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "total_years_experience": 6.5,
+    "skills": ["Python", "Django", "Flask", "PostgreSQL", "Docker", "Git"]
+  },
+  "002": {
+    "name": "Rohan Deshmukh",
+    "email": "rohan.deshmukh@example.com",
+    "total_years_experience": 5.25,
+    "skills": ["Java", "Spring Boot", "JavaScript", "MySQL", "Jenkins"]
+  },
+  "003": {
+    "name": "Meera Krishnan",
+    "email": "meera.k@example.org",
+    "total_years_experience": 4.5,
+    "skills": ["SQL", "Python", "Pandas", "R", "Tableau", "Power BI", "Excel"]
+  },
+  "004": {
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@example.com",
+    "total_years_experience": 0,
+    "skills": ["JavaScript", "React", "Node.js", "MongoDB", "HTML", "CSS"]
+  },
+  "005": {
+    "name": "Sana Qureshi",
+    "email": "sana.qureshi+jobs@example.com",
+    "total_years_experience": 4.0,
+    "skills": ["Python", "PyTorch", "FastAPI", "Kubernetes", "Apache Spark", "NumPy"]
+  },
+  "006": {
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@example.net",
+    "total_years_experience": 6.0,
+    "skills": ["Terraform", "Ansible", "AWS", "k8s", "Linux", "Bash", "GitHub Actions"]
+  },
+  "007": {
+    "name": "Kavya Reddy",
+    "email": "kavya.reddy@example.com",
+    "total_years_experience": 4.17,
+    "skills": ["Kotlin", "Java", "Firebase", "SQLite", "Git"]
+  },
+  "008": {
+    "name": "Vikram Singh Rathore",
+    "email": "vikram.rathore@example.com",
+    "total_years_experience": 5.75,
+    "skills": ["Jira", "Confluence", "SQL", "Excel", "Scrum"]
+  },
+  "009": {
+    "name": "Ananya Bose",
+    "email": "ananya.bose@example.com",
+    "total_years_experience": 2.25,
+    "skills": ["C++", "C#", "Unity", "Blender", "Git"]
+  },
+  "010": {
+    "name": "Farhan Ali",
+    "email": "farhan.ali@example.com",
+    "total_years_experience": 4,
+    "skills": ["TypeScript", "Vue.js", "Tailwind CSS"]
+  },
+  "011": {
+    "name": "Neha Kulkarni",
+    "email": "neha.kulkarni@example.com",
+    "total_years_experience": 5.33,
+    "skills": ["Selenium", "Python", "Postman", "JMeter", "Jira"]
+  },
+  "012": {
+    "name": "Thomas Berg",
+    "email": "thomas.berg@example.org",
+    "total_years_experience": 7.42,
+    "skills": ["Go", "PostgreSQL", "Redis", "gRPC", "Docker"]
+  },
+  "013": {
+    "name": "Ishita Chatterjee",
+    "email": "ishita.chatterjee@example.com",
+    "total_years_experience": 5.17,
+    "skills": ["Figma", "React", "Storybook", "CSS", "JavaScript"]
+  },
+  "014": {
+    "name": "S. Karthik",
+    "email": "karthik.s@example.com",
+    "total_years_experience": 8.58,
+    "skills": ["C", "Python", "FreeRTOS", "MATLAB"]
+  },
+  "015": {
+    "name": "Aditi Sharma",
+    "email": "aditi.sharma@example.com",
+    "total_years_experience": 5.5,
+    "skills": ["Python", "SQL", "Airflow", "Snowflake", "dbt"]
+  },
+  "016": {
+    "name": "Imran Shaikh",
+    "email": "imran.shaikh@example.com",
+    "total_years_experience": 6.5,
+    "skills": ["Azure", "Terraform", "PowerShell", "Windows Server"]
+  },
+  "017": {
+    "name": "Lakshmi Venkataraman",
+    "email": "lakshmi.v@example.com",
+    "total_years_experience": 5.92,
+    "skills": ["JavaScript", "TypeScript", "React", "Next.js", "NestJS", "PHP", "WordPress", "Redis"]
+  },
+  "018": {
+    "name": "Grace Mwangi",
+    "email": "grace.mwangi@example.org",
+    "total_years_experience": 8.0,
+    "skills": ["Python", "scikit-learn", "R", "SPSS", "SQL"]
+  },
+  "019": {
+    "name": "Harpreet Kaur",
+    "email": "harpreet.kaur@example.com",
+    "total_years_experience": 3.58,
+    "skills": ["Splunk", "Python", "Wireshark", "Nmap", "Nessus", "Linux"]
+  },
+  "020": {
+    "name": "Joseph D'Souza",
+    "email": "joseph.dsouza@example.com",
+    "total_years_experience": 9.5,
+    "skills": ["Swift", "SwiftUI", "Objective-C", "Core Data", "Fastlane", "Xcode"]
+  }
+}

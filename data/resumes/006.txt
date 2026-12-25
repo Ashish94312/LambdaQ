@@ -1,0 +1,24 @@
+DANIEL OKAFOR
+Lagos, Nigeria
+daniel.okafor@example.net
+
+PROFILE
+DevOps engineer with 6 years of experience across cloud and on-prem setups.
+
+WORK HISTORY
+
+QUARTZ HOSTING
+DevOps Engineer
+Sept. 2021 – Present
+Runs k8s clusters on AWS. Infrastructure managed with Terraform and Ansible.
+
+HARBOUR TELECOM
+Systems Administrator
+Jan. 2021 – Aug. 2021
+Looked after Linux servers and Bash scripts.
+
+EDUCATION
+HND Computer Science, 2016 – 2018
+
+TOOLS
+Terraform, Ansible, AWS, k8s, Linux, Bash, GitHub Actions

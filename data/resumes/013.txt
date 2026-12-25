@@ -1,0 +1,18 @@
+Ishita Chatterjee
+ishita.chatterjee@example.com
+
+Professional Summary
+Product designer moving into front-end development.
+
+Career History
+UI Developer, Saffron Studio, Feb 2024 - Present
+Turns Figma files into React components with Storybook.
+
+Product Designer, Saffron Studio, Nov 2021 - Jan 2024
+Research, wireframes and prototypes in Figma.
+
+Education
+B.Des, 2017 - 2021
+
+Skills
+Figma, React, Storybook, CSS, JavaScript

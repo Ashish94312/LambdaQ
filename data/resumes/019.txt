@@ -1,0 +1,22 @@
+Harpreet Kaur
+harpreet.kaur@example.com
+Security Analyst | Chandigarh
+
+Work Experience
+
+Security Analyst, Granite Cyber, Dec 2023 - Present
+Alert triage in Splunk. Phishing investigations. Scripts in Python.
+
+Project Experience
+Home lab, Jan 2022 - Dec 2022
+Wireshark captures, Nmap scans, Kali Linux.
+
+Internship Experience
+Security Intern, Granite Cyber, Jun 2023 - Nov 2023
+Vulnerability scans with Nessus.
+
+Education
+B.Tech Cyber Security, 2019 - 2023
+
+Skills
+Splunk, Python, Wireshark, Nmap, Nessus, Linux

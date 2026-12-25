@@ -1,0 +1,19 @@
+Imran Shaikh
+imran.shaikh@example.com
+
+Work Experience
+
+Cloud Engineer, Skylark Networks, Jan'23 - Present
+Azure landing zones, Terraform modules, PowerShell scripts.
+
+Support Engineer, Skylark Networks, Jul'20 - Dec'22
+Windows Server and Azure tickets.
+
+Education
+Diploma in Computer Engineering, 2017 - 2020
+
+Certifications
+Azure Administrator Associate, Mar 2022
+
+Technical Skills
+Azure, Terraform, PowerShell, Windows Server

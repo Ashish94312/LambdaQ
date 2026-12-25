@@ -1,0 +1,18 @@
+Grace Mwangi
+Nairobi, Kenya
+grace.mwangi@example.org
+
+Education
+BSc Mathematics, University course, 2013 - 2017
+
+Experience
+2021 - Present: Data Scientist, Acacia Health
+Forecasting models in Python with scikit-learn. Experiments in Jupyter.
+2018 - 2020: Statistician, Rift Surveys
+Survey weighting in R and SPSS.
+
+Skills
+Python, scikit-learn, R, SPSS, SQL
+
+Hobbies
+Reading, running

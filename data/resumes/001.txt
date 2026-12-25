@@ -1,0 +1,20 @@
+Priya Nair
+priya.nair@example.com | +91 00000 00001 | Kochi, Kerala
+
+Summary
+Backend engineer who likes simple, well-tested services.
+
+Work Experience
+Senior Backend Engineer, Bluepeak Systems, Jan 2023 - Present
+- Built order APIs in Python and Django
+- Moved reporting queries to PostgreSQL and cut page load times
+
+Backend Engineer, Tarang Labs, Jul 2020 - Dec 2022
+- Wrote REST services with Flask
+- Packaged services with Docker
+
+Education
+B.Tech in Computer Science, Aug 2016 - May 2020
+
+Skills
+Python, Django, Flask, PostgreSQL, Docker, Git

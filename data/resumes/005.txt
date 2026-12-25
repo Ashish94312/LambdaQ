@@ -1,0 +1,19 @@
+Sana Qureshi
+Machine Learning Engineer
+sana.qureshi+jobs@example.com
+
+Professional Experience
+
+Machine Learning Engineer, Lumen Forge
+2022 - 2025
+Trained ranking models in PyTorch. Served them with FastAPI on Kubernetes.
+
+Data Science Intern, Lumen Forge
+2021 - 2022
+Prepared features with Spark and NumPy.
+
+Education
+M.Tech, Artificial Intelligence, 2019 - 2021
+
+Skills
+Python, PyTorch, FastAPI, Kubernetes, Apache Spark, NumPy

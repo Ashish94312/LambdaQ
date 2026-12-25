@@ -1,0 +1,18 @@
+Name: Kavya Reddy
+Mobile: +91 00000 00007
+Email: kavya.reddy@example.com
+Location: Hyderabad
+
+Career Objective
+To work on Android apps used by many people.
+
+Experience Details
+1) Android Developer, Pixelmint Apps, 04/2023 - 11/2026
+   Kotlin, Jetpack Compose, Firebase
+2) Android Trainee, Pixelmint Apps, 10/2022 - 03/2023
+   Java, SQLite
+
+Academic Background
+B.Tech (CSE), 2018 - 2022
+
+Skills: Kotlin, Java, Firebase, SQLite, Git

@@ -1,0 +1,14 @@
+Thomas Berg                                Skills
+thomas.berg@example.org                    Go
+Oslo, Norway                               PostgreSQL
+                                           Redis
+Experience                                 gRPC
+Backend Developer, Fjordline Data          Docker
+May 2022 - Present
+Wrote stream processing services in Go.    Languages
+                                           Norwegian
+Developer, Birk Software                   English
+Aug 2019 - Apr 2022
+REST APIs and PostgreSQL schemas.          Education
+                                           BSc Informatics
+                                           2016 - 2019

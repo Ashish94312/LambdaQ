@@ -1,0 +1,22 @@
+Ananya Bose
+Kolkata | ananya.bose@example.com
+
+Skills
+C++, C#, Unity, Blender, Git
+
+Internships
+Game Development Intern, Paper Lantern Games, May 2024 - Jul 2024
+Built enemy movement in Unity with C#.
+
+Work Experience
+Gameplay Programmer, Paper Lantern Games, Aug 2024 - Jul 2026
+Physics and input code in C++.
+
+Academic Projects
+Maze solver, Jan 2023 - Mar 2023, written in C++
+
+Education
+B.Tech, Computer Science, 2020 - 2024
+
+References
+Joydeep Sen, Lead Programmer, joydeep.sen@example.net

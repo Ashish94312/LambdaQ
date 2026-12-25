@@ -1,0 +1,21 @@
+Contact
++91 00000 00003
+meera.k@example.org
+Bengaluru
+
+Meera Krishnan
+Data Analyst
+
+Experience
+Data Analyst, Coral Insights (Feb 2022 - Nov 2025)
+Dashboards in Tableau and Power BI for the sales team.
+Automated weekly reports using Python and Pandas.
+
+Freelance Analyst (Jun 2021 - Aug 2022)
+Survey analysis for two small clients using R and Excel.
+
+Education
+B.Sc Statistics, 2018 - 2021
+
+Key Skills
+SQL, Python, Pandas, R, Tableau, Power BI, Excel

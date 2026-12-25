@@ -1,0 +1,11 @@
+Farhan Ali
+farhan.ali@example.com
+Frontend Developer, Lucknow
+
+I have 4 years of experience building web front ends. Most of my work is in
+TypeScript and Vue.js, with some Tailwind CSS. I have no experience with Angular
+or Java, but I am happy to learn. I have led two redesigns and I go to the local
+JS meetup every month.
+
+Education
+BCA, 2019 - 2022

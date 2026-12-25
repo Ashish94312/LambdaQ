@@ -1,0 +1,23 @@
+Lakshmi Venkataraman
+Full Stack Developer
+lakshmi.v@example.com
+
+Experience
+
+Full Stack Developer, Banyan Commerce, Sep 2023 - Present
+Next.js storefront, NestJS services, Redis caching.
+
+Part-time Instructor, Codeshala, Jan 2024 - Dec 2024
+Taught weekend classes in JavaScript.
+
+Web Developer, Red Kite Media, Feb 2021 - Aug 2023
+WordPress sites in PHP. Later moved clients to React.
+
+Volunteer
+Website lead, City Food Drive, Jan 2019 - Dec 2020
+
+Education
+B.Sc Computer Science, 2017 - 2020
+
+Skills
+JavaScript, TypeScript, React, Next.js, NestJS, PHP, WordPress, Redis

@@ -1,0 +1,20 @@
+RESUME
+
+ROHAN DESHMUKH
+Pune, Maharashtra
+Email: Rohan.Deshmukh@Example.com
+
+EDUCATION
+B.E. Information Technology, 2015 - 2019
+
+EMPLOYMENT HISTORY
+Software Developer, Kestrel Softworks
+March 2021 to October 2024
+Maintained a billing system written in Java and Spring Boot. Wrote SQL reports.
+
+Junior Developer, Neem Digital
+August 2019 to February 2021
+Built internal tools with JavaScript and MySQL.
+
+TECHNICAL SKILLS
+Java, Spring Boot, JavaScript, MySQL, Jenkins
