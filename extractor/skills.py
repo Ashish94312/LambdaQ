@@ -31,6 +31,9 @@ def extract_skills(text):
     skills = set()
 
     for m in found:
+        # tried dropping low-score matches, F1 stayed at 0.73
+        if m["score"] < 0.8:
+            continue
         info = SKILL_DB.get(m["skill_id"])
         if info['skill_type'] == "Hard Skill":
             skills.add(info['skill_name'])
