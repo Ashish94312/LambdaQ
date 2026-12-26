@@ -4,6 +4,8 @@ from spacy.matcher import PhraseMatcher
 from skillNer.general_params import SKILL_DB
 from skillNer.skill_extractor_class import Phrase, SkillExtractor
 
+from extractor.experience import split_sections
+
 _extractor = None
 
 def get_extractor():
@@ -16,6 +18,11 @@ def get_extractor():
 
 
 def extract_skills(text):
+    # read only the skills section, if the resume has one
+    sections = split_sections(text)
+    if "skills" in sections:
+        text = "\n".join(sections["skills"])
+
     # res = get_extractor().extract_skills(text)
     res = get_extractor().annotate(text)["results"]
     # print(f"Extracted skills: {res}")

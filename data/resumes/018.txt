@@ -6,9 +6,9 @@ Education
 BSc Mathematics, University course, 2013 - 2017
 
 Experience
-2021 - Present: Data Scientist, Acacia Health
+2022 - Present: Data Scientist, Acacia Health
 Forecasting models in Python with scikit-learn. Experiments in Jupyter.
-2018 - 2020: Statistician, Rift Surveys
+2018 - 2021: Statistician, Rift Surveys
 Survey weighting in R and SPSS.
 
 Skills

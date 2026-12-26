@@ -74,31 +74,31 @@
   "013": {
     "name": "Ishita Chatterjee",
     "email": "ishita.chatterjee@example.com",
-    "total_years_experience": 5.17,
+    "total_years_experience": 4.83,
     "skills": ["Figma", "React", "Storybook", "CSS", "JavaScript"]
   },
   "014": {
     "name": "S. Karthik",
     "email": "karthik.s@example.com",
-    "total_years_experience": 8.58,
+    "total_years_experience": 7.33,
     "skills": ["C", "Python", "FreeRTOS", "MATLAB"]
   },
   "015": {
     "name": "Aditi Sharma",
     "email": "aditi.sharma@example.com",
-    "total_years_experience": 5.5,
+    "total_years_experience": 5.42,
     "skills": ["Python", "SQL", "Airflow", "Snowflake", "dbt"]
   },
   "016": {
     "name": "Imran Shaikh",
     "email": "imran.shaikh@example.com",
-    "total_years_experience": 6.5,
+    "total_years_experience": 6.33,
     "skills": ["Azure", "Terraform", "PowerShell", "Windows Server"]
   },
   "017": {
     "name": "Lakshmi Venkataraman",
     "email": "lakshmi.v@example.com",
-    "total_years_experience": 5.92,
+    "total_years_experience": 6.17,
     "skills": ["JavaScript", "TypeScript", "React", "Next.js", "NestJS", "PHP", "WordPress", "Redis"]
   },
   "018": {
@@ -110,13 +110,13 @@
   "019": {
     "name": "Harpreet Kaur",
     "email": "harpreet.kaur@example.com",
-    "total_years_experience": 3.58,
+    "total_years_experience": 3.5,
     "skills": ["Splunk", "Python", "Wireshark", "Nmap", "Nessus", "Linux"]
   },
   "020": {
     "name": "Joseph D'Souza",
     "email": "joseph.dsouza@example.com",
-    "total_years_experience": 9.5,
+    "total_years_experience": 9.42,
     "skills": ["Swift", "SwiftUI", "Objective-C", "Core Data", "Fastlane", "Xcode"]
   }
 }

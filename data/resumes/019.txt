@@ -4,7 +4,7 @@ Security Analyst | Chandigarh
 
 Work Experience
 
-Security Analyst, Granite Cyber, Dec 2023 - Present
+Security Analyst, Granite Cyber, Feb 2024 - Present
 Alert triage in Splunk. Phishing investigations. Scripts in Python.
 
 Project Experience
@@ -12,7 +12,7 @@ Home lab, Jan 2022 - Dec 2022
 Wireshark captures, Nmap scans, Kali Linux.
 
 Internship Experience
-Security Intern, Granite Cyber, Jun 2023 - Nov 2023
+Security Intern, Granite Cyber, Jul 2023 - Jan 2024
 Vulnerability scans with Nessus.
 
 Education

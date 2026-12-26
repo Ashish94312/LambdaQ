@@ -5,10 +5,10 @@ Professional Summary
 Product designer moving into front-end development.
 
 Career History
-UI Developer, Saffron Studio, Feb 2024 - Present
+UI Developer, Saffron Studio, May 2024 - Present
 Turns Figma files into React components with Storybook.
 
-Product Designer, Saffron Studio, Nov 2021 - Jan 2024
+Product Designer, Saffron Studio, Mar 2022 - Apr 2024
 Research, wireframes and prototypes in Figma.
 
 Education

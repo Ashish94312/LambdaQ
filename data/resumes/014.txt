@@ -4,7 +4,7 @@ Chennai
 
 EXPERIENCE
 
-Embedded Engineer, Volt & Vane, Jun 2018 - Till Date
+Embedded Engineer, Volt & Vane, Sep 2019 - Till Date
 Firmware in C for motor controllers. FreeRTOS, CAN bus.
 Test scripts in Python.
 

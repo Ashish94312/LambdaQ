@@ -15,7 +15,7 @@ def extract_name(text):
 
     text = " ".join(lines)
     model = get_model()
-    result = model.predict_entities(text, entity_types=["PERSON"],threshold=0.5)
+    result = model.predict_entities(text, labels=["person"], threshold=0.5)
     if result:
         return result[0]["text"]
     else:

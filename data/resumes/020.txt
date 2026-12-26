@@ -8,13 +8,13 @@ Shipped five apps. Mentored three junior developers.
 
 Experience
 
-iOS Developer, Mango Tide Apps, Jan 2020 - Present
+iOS Developer, Mango Tide Apps, Apr 2021 - Present
 Swift, SwiftUI and Core Data. Release builds with Fastlane.
 
-Consultant (evenings), self-employed, Mar 2021 - Feb 2023
+Consultant (evenings), self-employed, Jun 2022 - Mar 2024
 Objective-C maintenance for one client.
 
-Software Engineer, Lagoon Tech, Jun 2017 - Nov 2019
+Software Engineer, Lagoon Tech, Aug 2017 - Mar 2021
 Objective-C and Swift apps for hotels.
 
 Education

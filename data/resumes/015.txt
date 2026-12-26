@@ -6,10 +6,10 @@ Aditi Sharma
 aditi.sharma@example.com
 
 Where I have worked
-Copper Leaf Analytics, Data Engineer, Oct 2022 - Present
+Copper Leaf Analytics, Data Engineer, Jan 2023 - Present
 Airflow pipelines loading data into Snowflake. Transformations in dbt.
 
-Copper Leaf Analytics, Associate Engineer, Jul 2021 - Sep 2022
+Copper Leaf Analytics, Associate Engineer, Aug 2021 - Dec 2022
 Python scripts and SQL tables.
 
 Where I studied

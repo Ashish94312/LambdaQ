@@ -3,10 +3,10 @@ imran.shaikh@example.com
 
 Work Experience
 
-Cloud Engineer, Skylark Networks, Jan'23 - Present
+Cloud Engineer, Skylark Networks, Apr'23 - Present
 Azure landing zones, Terraform modules, PowerShell scripts.
 
-Support Engineer, Skylark Networks, Jul'20 - Dec'22
+Support Engineer, Skylark Networks, Sep'20 - Mar'23
 Windows Server and Azure tickets.
 
 Education

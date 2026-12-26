@@ -4,13 +4,13 @@ lakshmi.v@example.com
 
 Experience
 
-Full Stack Developer, Banyan Commerce, Sep 2023 - Present
+Full Stack Developer, Banyan Commerce, Jun 2023 - Present
 Next.js storefront, NestJS services, Redis caching.
 
-Part-time Instructor, Codeshala, Jan 2024 - Dec 2024
+Part-time Instructor, Codeshala, Mar 2024 - Feb 2025
 Taught weekend classes in JavaScript.
 
-Web Developer, Red Kite Media, Feb 2021 - Aug 2023
+Web Developer, Red Kite Media, Nov 2020 - May 2023
 WordPress sites in PHP. Later moved clients to React.
 
 Volunteer
